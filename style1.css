@@ -1,0 +1,53 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+
+    background-color: beige;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 50px;
+    background-color: aquamarine;
+}
+.logo{
+    align-items: center;
+}
+.logo img{
+    width: 150px;
+    height:100px;
+    transition: transform 0.3 ease;
+}
+.logo img:hover{
+    transform: scale(1.5);
+}
+.nav-menu{
+    display: flex;
+    gap: 40px;
+
+}
+.nav-menu li{
+    list-style:none ;
+}
+.nav-menu a{
+    text-decoration: none;
+    color: blueviolet;
+    font-weight: bold;
+    font-size: 20px;
+    transition: all 0.5 ease;
+}
+.nav-menu a:hover{
+    color: brown;
+    transform: translateY(-20px);
+}
+.header-button button:hover{
+    background: linear-gradient( 133, 125, 17);
+    transform: translateY(-20px);
+    box-shadow: 0 5px 10px rgba(223, 215, 7);
+}
